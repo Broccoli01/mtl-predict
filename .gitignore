@@ -1,0 +1,9 @@
+# 忽略根目录data、row_data整个目录
+data/
+row_data/
+visual_test/
+# 忽略src下所有work_dir*前缀的文件夹（精准匹配）
+src/work_dir*/
+# 忽略所有Python编译缓存（新增核心规则）
+**/__pycache__/
+*.pyc
